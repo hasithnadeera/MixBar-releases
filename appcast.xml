@@ -3,15 +3,14 @@
   <channel>
     <title>MixBar</title>
     <item>
-      <title>Version 3.1.4</title>
-      <pubDate>Thu, 03 Dec 2026 06:39:26 +0000</pubDate>
-      <sparkle:version>3.1.4</sparkle:version>
-      <sparkle:shortVersionString>3.1.4</sparkle:shortVersionString>
+      <title>Version 3.1.6</title>
+      <pubDate>Wed, 16 Dec 2026 06:27:15 +0000</pubDate>
+      <sparkle:version>3.1.6</sparkle:version>
+      <sparkle:shortVersionString>3.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-      <description><![CDATA[- Show or hide Claude and Codex usage separately in the menu bar (Settings → AI usage → Menu bar).
-- AI limit alerts, Island notices, active-screen Island and System stats.]]></description>
-      <enclosure url="https://github.com/hasithnadeera/MixBar-releases/releases/download/v3.1.4/MixBar-3.1.4.zip"
-        type="application/octet-stream" sparkle:edSignature="TrHUZzgbNEEzUQyWKPD2tqDcZ5K6vKByHZ6KXqJtvgeQ3jlzVDfrFm1NmwoXOYLSroU9OF/BJhdYyTRuHABjBw==" length="3120916" />
+      <description><![CDATA[Weekly-only plans now show just the weekly limit in the menu bar. Improvements to AI usage alerts, the Island and Now Playing. This release uses a new update key: if you're on 3.1.4 or earlier, download it manually once.]]></description>
+      <enclosure url="https://github.com/hasithnadeera/MixBar-releases/releases/download/v3.1.6/MixBar-3.1.6.zip"
+        type="application/octet-stream" sparkle:edSignature="RflDSRPI9D7KMn3AiuV0rZ3khCBLH5zkr+BSMxVwdHvNB5/YIv0sTTQwPDFDVTSOgKBZ4la1eXFhr3KqYvHsDw==" length="3140873" />
     </item>
   </channel>
 </rss>
